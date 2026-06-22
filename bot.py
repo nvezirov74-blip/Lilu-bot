@@ -1,10 +1,10 @@
-```python
 import os
 import time
 import telebot
 from datetime import datetime
 
-TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '8869931173:AAHZXvx5X4UrGpof2N1bVtuNz11ZqXK0VIo')
+# Токен (можно оставить так, без переменной окружения, если не хочешь заморачиваться)
+TOKEN = '8869931173:AAHZXvx5X4UrGpof2N1bVtuNz11ZqXK0VIo'
 bot = telebot.TeleBot(TOKEN)
 
 user_histories = {}
@@ -45,4 +45,3 @@ def handle_message(message):
 if __name__ == '__main__':
     print("Бот LiLU запущен...")
     bot.infinity_polling()
-```
